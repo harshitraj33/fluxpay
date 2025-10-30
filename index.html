@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>FluxPay — Payments for modern businesses</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">
+          <img src="logo.svg" alt="FluxPay logo" width="40" height="40">
+          <span class="brand">FluxPay</span>
+        </a>
+        <nav class="main-nav" id="mainNav">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#docs">Docs</a>
+          <button class="btn btn-ghost" id="ctaTop">Get started</button>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Payments, simplified for builders</h1>
+            <p class="lead">Process global payments, manage subscriptions, and grow with developer-first APIs and dashboard tooling.</p>
+            <div class="hero-ctas">
+              <button class="btn btn-primary" id="ctaMain">Create free account</button>
+              <a class="btn btn-outline" href="#pricing">See pricing</a>
+            </div>
+            <p class="small">Trusted by teams at startups and enterprises alike.</p>
+          </div>
+          <div class="hero-card">
+            <div class="card">
+              <h3>Live demo</h3>
+              <p><strong>$0.30</strong> + 2.9% per successful charge • Test mode enabled</p>
+              <div class="mini-stats">
+                <div>
+                  <span class="num">$12.4k</span>
+                  <span class="lbl">MRR</span>
+                </div>
+                <div>
+                  <span class="num">1.2k</span>
+                  <span class="lbl">Transactions</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <div class="container">
+          <h2 class="section-title">Everything you need to accept payments</h2>
+          <p class="section-sub">A subset of features inspired by clean, developer-friendly platforms.</p>
+          <div class="grid">
+            <div class="feature">
+              <h3>Developer APIs</h3>
+              <p>Beautiful, well-documented APIs and SDKs for any stack: Node, Python, Go, and more.</p>
+            </div>
+            <div class="feature">
+              <h3>Subscription billing</h3>
+              <p>Create flexible subscription models with trials, coupons, and prorations handled for you.</p>
+            </div>
+            <div class="feature">
+              <h3>Fraud protection</h3>
+              <p>Built-in tools to detect suspicious transactions and reduce chargebacks.</p>
+            </div>
+            <div class="feature">
+              <h3>Dashboard & Reports</h3>
+              <p>Intuitive dashboard to reconcile payments, export reports, and manage disputes.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing">
+        <div class="container">
+          <h2 class="section-title">Pricing</h2>
+          <p class="section-sub">Simple, transparent pricing you can predict.</p>
+          <div class="pricing-grid">
+            <div class="plan">
+              <h3>Starter</h3>
+              <p class="price">0% monthly + <strong>$0.30</strong> + 2.9%</p>
+              <ul>
+                <li>Basic payments</li>
+                <li>Hosted invoices</li>
+                <li>Email support</li>
+              </ul>
+              <button class="btn btn-primary btn-block">Start free</button>
+            </div>
+            <div class="plan popular">
+              <div class="ribbon">Popular</div>
+              <h3>Scale</h3>
+              <p class="price">Custom pricing</p>
+              <ul>
+                <li>Volume discounts</li>
+                <li>Advanced routing</li>
+                <li>Dedicated support</li>
+              </ul>
+              <button class="btn btn-primary btn-block">Contact sales</button>
+            </div>
+            <div class="plan">
+              <h3>Enterprise</h3>
+              <p class="price">SLA & custom</p>
+              <ul>
+                <li>Account manager</li>
+                <li>Custom integrations</li>
+                <li>Priority support</li>
+              </ul>
+              <button class="btn btn-outline btn-block">Talk to us</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="docs" class="cta-band">
+        <div class="container">
+          <h2>Ready to build?</h2>
+          <p>Sign up and get API keys in under a minute. Or explore the docs to see what's possible.</p>
+          <div>
+            <button class="btn btn-primary" id="ctaDocs">Get API keys</button>
+            <a class="btn btn-ghost" href="#">Read docs</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© <span id="year">2025</span> FluxPay — Built for builders.</div>
+        <nav class="footer-nav">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal-backdrop" id="modalBackdrop"></div>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose">×</button>
+        <h3 id="modalTitle">Create your free FluxPay account</h3>
+        <p>Enter an email to start a test account (this demo does not send data).</p>
+        <form id="modalForm">
+          <input type="email" id="emailInput" placeholder="you@company.com" required>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Create account</button>
+            <button class="btn btn-ghost" type="button" id="modalCancel">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
